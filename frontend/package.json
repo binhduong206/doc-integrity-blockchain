@@ -1,0 +1,37 @@
+{
+  "name": "doc-integrity-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "dev": "vite",
+    "api": "tsx server/index.ts",
+    "dev:sepolia": "vite --mode sepolia --port 5174 --strictPort",
+    "api:sepolia": "tsx server/index.ts --sepolia",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "build:sepolia": "npm run typecheck && vite build --mode sepolia",
+    "preview:sepolia": "vite preview --mode sepolia --port 4174 --strictPort"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "ethers": "^6.15.0",
+    "express": "^5.1.0",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.6.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.8.3",
+    "vite": "^7.2.0"
+  }
+}
